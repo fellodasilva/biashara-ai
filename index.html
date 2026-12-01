@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biashara AI</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f6fc;
+  color: #172554;
+}
+header {
+  background: #102b59;
+  color: white;
+  padding: 22px;
+  text-align: center;
+}
+header h1 { margin: 0; font-size: 28px; }
+header p { color: #cbd5e1; }
+main {
+  max-width: 850px;
+  margin: auto;
+  padding: 22px;
+}
+.welcome {
+  background: white;
+  padding: 24px;
+  border-radius: 16px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 15px #00000010;
+}
+h2 { color: #102b59; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(140px,1fr));
+  gap: 14px;
+}
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 3px 12px #00000010;
+}
+.card span { font-size: 30px; }
+button {
+  background: #1769e0;
+  color: white;
+  border: none;
+  padding: 13px 20px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 16px;
+}
+input {
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  border: 1px solid #ccd5e5;
+  border-radius: 9px;
+}
+#answer {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 15px;
+  white-space: pre-wrap;
+}
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #64748b;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🌍 Biashara AI</h1>
+  <p>Your Global Business Assistant</p>
+</header>
+
+<main>
+  <section class="welcome">
+    <h2>Welcome to Biashara AI!</h2>
+    <p>Grow your business with smart ideas and technology.</p>
+    <input id="question" placeholder="What business help do you need?">
+    <button onclick="askAI()">Ask Biashara AI</button>
+    <div id="answer"></div>
+  </section>
+
+  <h2>Our Services</h2>
+  <div class="grid">
+    <div class="card"><span>💡</span><h3>Business Ideas</h3></div>
+    <div class="card"><span>📢</span><h3>Marketing</h3></div>
+    <div class="card"><span>💰</span><h3>Finance</h3></div>
+    <div class="card"><span>📊</span><h3>Business Plans</h3></div>
+    <div class="card"><span>🌐</span><h3>Global Business</h3></div>
+    <div class="card"><span>🤖</span><h3>AI Assistant</h3></div>
+  </div>
+</main>
+
+<footer>
+  © 2026 Biashara AI | Business Without Borders
+</footer>
+
+<script>
+function askAI() {
+  const q = document.getElementById("question").value.trim();
+  const answer = document.getElementById("answer");
+
+  if (!q) {
+    answer.textContent = "Please enter your business question.";
+    return;
+  }
+
+  answer.textContent =
+    "Thank you for using Biashara AI! Your question is: " + q +
+    "\n\nOur AI assistant will be connected in the next development stage.";
+}
+</script>
+
+</body>
+</html>
